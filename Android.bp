@@ -1,0 +1,9 @@
+android_app_import {
+        name: "Cromite",
+        owner: "Chromium",
+        apk: "prebuilt/arm64/cromite.apk",
+        certificate: "platform",
+        dex_preopt: {
+                enabled: false,
+        },
+}
